@@ -1,4 +1,4 @@
-### 網頁:
+### 網頁
 > 1. index.html: 網頁初始
 > 2. login.html: 使用者登入 (user_mail, password, botton_login)
 > 3. register.html: 使用者註冊 (user_mail, password, confirm_password, botton_register)
@@ -13,7 +13,7 @@
 >> account_id: 儲存帳戶之帳號  
 >> account_password: 儲存帳戶之密碼  
 
-### 文字檔:
+### 文字檔
 > 1. users.csv: 儲存使用者資訊(已註冊帳戶)  
 編號|姓名|帳號(email)|密碼
 > 2. personal_accounts.csv: 儲存個別使用者保存的帳密  
